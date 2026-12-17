@@ -9,7 +9,7 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-[#362522]">
           {/* Brand Column (4 cols) */}
           <div className="lg:col-span-4">
-            <Link href="#home" className="flex items-center gap-2.5 mb-4 group">
+            <Link href="/#home" className="flex items-center gap-2.5 mb-4 group">
               <div className="w-8 h-8 rounded-full bg-maroon text-white flex items-center justify-center font-bold text-sm tracking-tight shadow-sm transition-transform group-hover:scale-105">
                 D!
               </div>
@@ -34,29 +34,29 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5 text-sm text-[#D8CCC7]">
               <li>
-                <a href="#home" className="hover:text-white transition-colors">
+                <Link href="/#home" className="hover:text-white transition-colors">
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#why-german" className="hover:text-white transition-colors">
+                <Link href="/#why-german" className="hover:text-white transition-colors">
                   Why Learn German?
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   Courses
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#pricing" className="hover:text-white transition-colors">
+                <Link href="/#pricing" className="hover:text-white transition-colors">
                   Pricing
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="hover:text-white transition-colors">
+                <Link href="/#contact" className="hover:text-white transition-colors">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -68,29 +68,29 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5 text-sm text-[#D8CCC7]">
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   A1 Foundation
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   A2 Elementary
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   B1 Intermediate
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   B2 Upper Intermediate
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   C1–C2 Advanced
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -102,24 +102,24 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5 text-sm text-[#D8CCC7]">
               <li>
-                <a href="#features" className="hover:text-white transition-colors">
+                <Link href="/#features" className="hover:text-white transition-colors">
                   Learning Resources
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#courses" className="hover:text-white transition-colors">
+                <Link href="/#courses" className="hover:text-white transition-colors">
                   Exam Preparation
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#features" className="hover:text-white transition-colors">
+                <Link href="/#features" className="hover:text-white transition-colors">
                   Vocabulary Guide
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#faq" className="hover:text-white transition-colors">
+                <Link href="/#faq" className="hover:text-white transition-colors">
                   FAQ
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -131,29 +131,29 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2.5 text-sm text-[#D8CCC7]">
               <li>
-                <a href="#about" className="hover:text-white transition-colors">
+                <Link href="/#about" className="hover:text-white transition-colors">
                   About DeutschFIT
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#about" className="hover:text-white transition-colors">
+                <Link href="/#about" className="hover:text-white transition-colors">
                   Meet Your Coach
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="hover:text-white transition-colors">
+                <Link href="/#contact" className="hover:text-white transition-colors">
                   Contact
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="hover:text-white transition-colors">
+                <Link href="/privacy-policy" className="hover:text-white transition-colors">
                   Privacy Policy
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="hover:text-white transition-colors">
+                <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
                   Terms & Conditions
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -163,10 +163,15 @@ export const Footer: React.FC = () => {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#AA9C97]">
           <div>© 2026 DeutschFIT. All rights reserved.</div>
           <div className="flex items-center gap-6">
-            <span>Designed with modern European editorial aesthetics</span>
-            <a href="#home" className="hover:text-white transition-colors">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
+              Terms & Conditions
+            </Link>
+            <Link href="/#home" className="hover:text-white transition-colors">
               Back to top ↑
-            </a>
+            </Link>
           </div>
         </div>
       </Container>

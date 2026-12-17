@@ -23,12 +23,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
   }, []);
 
   const navLinks = [
-    { label: 'Home', href: '#home' },
-    { label: 'Why Learn German?', href: '#why-german' },
-    { label: 'Courses', href: '#courses' },
-    { label: 'About Us', href: '#about' },
-    { label: 'Resources', href: '#features' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Home', href: '/#home' },
+    { label: 'Why Learn German?', href: '/#why-german' },
+    { label: 'Courses', href: '/#courses' },
+    { label: 'About Us', href: '/#about' },
+    { label: 'Resources', href: '/#features' },
+    { label: 'Contact', href: '/#contact' },
   ];
 
   return (
@@ -44,7 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenBooking }) => {
         <div className="flex items-center justify-between">
           {/* Brand Logo - Maroon/Terracotta Theme Style */}
           <Link
-            href="#home"
+            href="/#home"
             className="flex items-center gap-2.5 group cursor-pointer select-none"
             aria-label="DeutschFIT Home"
           >
