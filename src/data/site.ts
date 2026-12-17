@@ -154,6 +154,7 @@ export const TRANSFORMATION_DATA = {
 
 export const SITE_CONFIG = {
   brandName: 'DeutschFIT',
+  domain: 'https://www.utktech.shop',
   founderName: 'Utkal Das',
   founderTitle: 'Founder of DeutschFIT | German Language Trainer & Coach',
   founderCopy:
